@@ -1,6 +1,7 @@
 import streamlit as st  # For creating the web UI
 import requests  # For sending API requests to Hugging Face
-import os
+import os  # Provides functions to interact with the operating system, such as accessing environment variables
+
 
 # Defines page style with HTML and CSS
 st.markdown(
@@ -88,9 +89,6 @@ if st.button("Generate Plan"):
             st.success("Done! 🎉 Here's your personalized plan:")
 
             st.text(plan)
-
-            # Display table version of the plan
-            st.markdown("### 📋 Tabular View of Your Plan")
             st.download_button(
                 label="📥 Download Plan as TXT",
                 data=plan,
